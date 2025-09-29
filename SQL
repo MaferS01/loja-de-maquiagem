@@ -1,0 +1,15 @@
+CREATE TABLE products (
+id SERIAL PRIMARY KEY,
+name VARCHAR(100),
+description TEXT,
+price DECIMAL(10,2)
+);
+
+
+INSERT INTO products (name, description, price) VALUES
+('Batom Matte', 'Cor intensa e longa duração', 49.00),
+('Base Líquida', 'Cobertura natural e uniforme', 89.00),
+('Paleta de Sombras', '12 cores vibrantes', 120.00),
+('Máscara de Cílios', 'Volume e definição', 59.00),
+('Blush Compacto', 'Toque de cor saudável', 45.00),
+('Pó Translúcido', 'Acabamento leve e aveludado', 55.00);
